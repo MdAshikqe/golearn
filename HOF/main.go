@@ -13,10 +13,10 @@ func multiplyBy(factor int) func(int) int {
 }
 
 func main() {
-	// add := func(a int, b int) int {
-	// 	return a + b
-	// }
-	// fmt.Println(calculate(2, 101, add))
+	add := func(a int, b int) int {
+		return a + b
+	}
+	fmt.Println(calculate(2, 101, add))
 
 	double := multiplyBy(2)
 	triple := multiplyBy(3)
